@@ -2,7 +2,7 @@
 * Use [Travis CI](http://docs.travis-ci.com/user/getting-started/) to automate testing of your project.<br/>
 * Learn basics of testing utility [hapijs / lab](https://github.com/hapijs/lab).<br/>
 * Use [hapijs / code ](https://github.com/hapijs/code) BDD assertion library with "lab".<br/>
-* Learn to use lab and code requiring 100% test coverage and linting with default rules.
+* Use lab and code requiring 100% test coverage and linting with default rules.
 * Write basic tests to verify our plugin works.
 * Create a standard hapi.js Makefile to make it easy to generate
   testing reports (Example: HTML coverage report).
