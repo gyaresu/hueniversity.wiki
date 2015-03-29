@@ -1,8 +1,6 @@
 ### Lesson Objectives
-* Use Travis CI to automate testing of your project.<br/>
-  Read more at: [Travis CI](http://docs.travis-ci.com/user/getting-started/)<br/>
-* Learn basics of hapijs testing utility "lab".<br/>
-  Read more about lab at: [hapijs / lab](https://github.com/hapijs/lab)
+* Use [Travis CI](http://docs.travis-ci.com/user/getting-started/) to automate testing of your project.<br/>
+* Learn basics of testing utility [hapijs / lab](https://github.com/hapijs/lab).<br/>
 * Use "code" BDD assertion library with "lab".<br/>
   Read more about code at: [hapijs / code ](https://github.com/hapijs/code)
 * Learn to use lab and code requiring 100% test coverage and linting with default rules.
