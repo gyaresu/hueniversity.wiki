@@ -7,7 +7,7 @@
 * Create a standard hapi.js Makefile to make it easy to generate
   testing reports (Example: HTML coverage report).
 * Use npm to install new packages and modify your package.json file.
-* Above objectives based on [hueniversity's milestone 0.0.3](https://github.com/hueniverse/hueniversity/issues/79)
+* Above objectives based on [hueniversity's milestone 0.0.3](https://github.com/hueniverse/hueniversity/issues/79) (must read)
 
 ### Contents
 1.  [git setup](https://github.com/hueniverse/hueniversity/wiki/3.1-git-setup)
