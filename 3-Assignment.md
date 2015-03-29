@@ -12,7 +12,7 @@
 * Use npm to install new packages and modify your package.json file.
 
 ### Contents
-1.  [git setup](https://github.com/zoe-1/hueniversity/wiki/3.1-git-setup)
+1.  [git setup](https://github.com/hueniverse/hueniversity/wiki/3.1-git-setup)
 2.  [Configure for Travis](https://github.com/zoe-1/hueniversity/wiki/3.2-Configure-for-Travis)<br/>
 3.  [Install Packages Using npm](https://github.com/zoe-1/hueniversity/wiki/3.3-Install-Packages)
 4.  [Refactor Start Up Process](https://github.com/zoe-1/hueniversity/wiki/3.4-Refactor-startup-process) 
