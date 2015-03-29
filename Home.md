@@ -1,4 +1,4 @@
-# Welcome to the hueniversity wiki!
+# Hueniversity wiki!
 
 ## Contents
 Assignment3
