@@ -25,5 +25,5 @@
 [@zoe-1 Assignment3](https://github.com/zoe-1/hueniversity/tree/assignment3)<br/>
 This tutorial is commentary on above code :-)
 
-### Other helpful content
+### Other Helpful Resources
 [@hueniverse's node.js code tips](https://gist.github.com/hueniverse/a06f6315ea736ed1b46d)
